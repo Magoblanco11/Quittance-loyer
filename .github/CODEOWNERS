@@ -1,0 +1,26 @@
+# Fichiers protégés — logique fiscale sensible
+# Tout PR modifiant ces fichiers requiert l'approbation de @Magoblanco11.
+# Référence : CLAUDE.md "Fichiers à risque élevé de régression"
+
+# Moteurs de calcul VLC/RVL/TEOM (Art. 324 O–R CGI, Art. 1518 A bis CGI)
+src/lib/vlcCalculations.ts                                     @Magoblanco11
+src/lib/vlcHabitationCalculations.ts                          @Magoblanco11
+src/lib/rvlCalculations.ts                                     @Magoblanco11
+src/lib/teomCalculations.ts                                    @Magoblanco11
+
+# Coefficients légaux (Art. 1518 bis CGI)
+src/lib/coefficientsRevalorisationService.ts                   @Magoblanco11
+src/lib/coefficientsActualisationService.ts                    @Magoblanco11
+
+# Formulaire principal (orchestration calcul + UX)
+src/components/HabitationVLCForm.tsx                           @Magoblanco11
+
+# Edge Functions de génération de dossier
+supabase/functions/_shared/buildVLCCalculationHTML.ts          @Magoblanco11
+supabase/functions/generate-complete-dossier/index.ts          @Magoblanco11
+
+# API externe Maps (breaking changes silencieux)
+src/lib/googleMapsLoader.ts                                    @Magoblanco11
+
+# Suite de tests de régression
+src/lib/__tests__/                                             @Magoblanco11

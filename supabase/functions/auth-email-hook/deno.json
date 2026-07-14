@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "npm:resend@4.5.1": "npm:resend@4.5.1"
+  }
+}

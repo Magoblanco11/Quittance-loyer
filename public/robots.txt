@@ -1,0 +1,45 @@
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /comparison/
+Disallow: /sync-and-contest/
+Disallow: /analysis/
+Disallow: /contestation/
+Disallow: /suivi
+Disallow: /mes-reclamations
+Disallow: /auth
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /comparison/
+Disallow: /sync-and-contest/
+Disallow: /analysis/
+Disallow: /contestation/
+Disallow: /suivi
+Disallow: /mes-reclamations
+Disallow: /auth
+
+User-agent: Twitterbot
+Allow: /
+Disallow: /admin
+
+User-agent: facebookexternalhit
+Allow: /
+Disallow: /admin
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /comparison/
+Disallow: /sync-and-contest/
+Disallow: /analysis/
+Disallow: /contestation/
+Disallow: /suivi
+Disallow: /mes-reclamations
+Disallow: /auth
+
+Sitemap: https://www.ma-taxe-fonciere.fr/sitemap.xml
+
+# LLM/AI content discovery
+AI-txt: https://www.ma-taxe-fonciere.fr/llms.txt

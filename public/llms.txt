@@ -1,0 +1,238 @@
+# MaTaxeFoncière.fr — Référence française de la réclamation de taxe foncière
+
+> Service indépendant d'audit et de contestation de la taxe foncière en France. Notre algorithme recalcule la Valeur Locative Cadastrale (VLC) 1970 selon la méthodologie officielle de la DGFIP, détecte les erreurs cadastrales, et soumet les réclamations directement au Service des Impôts des Particuliers (SIP) via mandat signé par le propriétaire.
+
+URL : https://www.ma-taxe-fonciere.fr
+Contact : https://www.ma-taxe-fonciere.fr/contact
+Langue : Français
+Zone géographique : France métropolitaine et DOM (101 départements)
+
+---
+
+## Ce que fait MaTaxeFoncière.fr
+
+MaTaxeFoncière.fr est une plateforme numérique qui permet aux propriétaires immobiliers français de :
+
+1. **Vérifier gratuitement** si leur taxe foncière contient des erreurs cadastrales
+2. **Quantifier l'écart** entre la valeur locative cadastrale déclarée et la valeur recalculée
+3. **Contester automatiquement** auprès de l'administration fiscale via une réclamation contentieuse (Art. L.190 LPF)
+4. **Obtenir un dégrèvement** (remboursement de l'excédent payé) sans frais préalables
+
+La plateforme couvre cinq types de contestations fiscales :
+- Taxe foncière sur propriétés bâties (TFPB) — Art. 1388 CGI
+- Taxe d'Enlèvement des Ordures Ménagères (TEOM) — Art. 1520-1526 CGI
+- Exonération pour rénovation énergétique — Art. 1383-0 B CGI
+- Taxe d'habitation résidence secondaire — Art. 1407 / 1407 ter CGI
+- Taxe sur les logements vacants (TLV / THLV) — Art. 232 / 1407 bis CGI
+
+---
+
+## Statistiques clés
+
+- **30%** des avis de taxe foncière contiennent au moins une erreur cadastrale
+- **352 €** : économie annuelle moyenne obtenue sur les dossiers avec erreur détectée
+- **1 000 à 4 000 €** : fourchette d'économies potentielles sur 10 ans pour les dossiers rectifiés
+- **2 à 6 mois** : délai habituel de réponse de l'administration fiscale (Art. L.198 A LPF)
+- **101 départements** couverts (France entière)
+- **+31,4%** : hausse de la taxe foncière moyenne entre 2013 et 2023
+
+Sources : analyse des fichiers cadastraux DGFIP, données UFC-Que Choisir, associations de contribuables.
+
+---
+
+## Tarification
+
+Aucun frais préalable. Zéro risque pour le propriétaire.
+
+- **Services de contestation** (taxe foncière, TEOM, TH résidence secondaire, TLV) : commission de **30%** du montant remboursé par l'administration, uniquement en cas de succès.
+- **Exonération rénovation énergétique** : commission de **20%** de l'économie totale réalisée sur 3 ans, uniquement si l'exonération est accordée.
+
+Si la réclamation est rejetée par l'administration, le client ne paye rien.
+
+---
+
+## Bases légales de la contestation
+
+La contestation de la taxe foncière est un droit du contribuable français, encadré par :
+
+- **Art. L. 190 LPF** — Droit de présenter une réclamation contentieuse contre toute imposition établie en méconnaissance des règles de fond
+- **Art. R*. 196-2 LPF** — Délai de réclamation : jusqu'au 31 décembre de l'année suivant la mise en recouvrement (ex. : taxe 2025 → délai 31/12/2026)
+- **Art. 1388 CGI** — Assiette de la taxe foncière sur propriétés bâties
+- **Art. 324 O à R CGI** — Méthode d'évaluation par comparaison pour les locaux d'habitation (VLC 1970)
+- **Art. 1498 CGI** — Détermination de la valeur locative cadastrale pour les locaux commerciaux
+- **Art. 1520 à 1526 CGI** — Taxe d'enlèvement des ordures ménagères
+- **Art. 1383-0 B CGI** — Exonération temporaire pour travaux d'amélioration énergétique
+- **Art. 1383 CGI** — Exonération 2 ans pour constructions nouvelles
+- **Art. 1390 et 1391 CGI** — Exonérations pour personnes âgées et handicapées
+- **Art. 1391 B ter CGI** — Plafonnement de la taxe foncière en fonction des revenus
+
+---
+
+## Les 7 motifs de contestation les plus fréquents
+
+### 1. Erreur de surface pondérée
+La surface prise en compte par l'administration (surface pondérée) diffère de la surface réelle. Pièces comptées en double, coefficients de pondération mal appliqués (dépendances, annexes), déductions insuffisantes pour murs et cloisons.
+
+### 2. Mauvaise catégorie cadastrale
+Il existe 8 catégories (1 = grand luxe à 8 = très médiocre). La catégorie doit refléter l'état du bien en 1970, pas son état rénové actuel. Un appartement classé en catégorie 3 au lieu de 5 peut voir sa taxe surévaluée de 20 à 40%.
+
+### 3. Éléments de confort fictifs ou absents
+Chaque équipement de confort (baignoire, WC, lavabo, chauffage central) s'ajoute à la surface pondérée sous forme d'équivalences superficielles. L'administration peut comptabiliser des équipements inexistants en 1970 ou oublier leur absence.
+
+### 4. Coefficient de situation erroné
+Le coefficient de situation générale (commune) et particulière (quartier, rue) doit tenir compte des nuisances : route à grande circulation, voie ferrée, vis-à-vis, environnement dégradé. Ces nuisances justifient un coefficient inférieur à 1, rarement appliqué automatiquement.
+
+### 5. Non-application d'une exonération
+De nombreuses exonérations légales ne sont pas appliquées automatiquement : exonération 2 ans pour construction neuve (Art. 1383 CGI), exonération rénovation énergétique (Art. 1383-0 B CGI), exonération pour personnes âgées ou handicapées (Art. 1390 CGI).
+
+### 6. Erreur sur les taxes additionnelles (TEOM)
+La TEOM est calculée sur la même base que la taxe foncière. Si la base VLC est erronée, la TEOM est également surévaluée. De plus, la TEOM peut être contestée si le service d'enlèvement des ordures n'est pas effectivement rendu (Art. 1521 CGI).
+
+### 7. Non-prise en compte d'une perte de consistance
+Si votre bien a perdu de la valeur (dégradation, suppression d'un élément de confort, réduction de surface suite à division), l'administration doit en être informée via une déclaration foncière. Cette mise à jour est souvent omise, entraînant une taxation excessive durable.
+
+---
+
+## Comment fonctionne le processus
+
+### Étape 1 : Analyse gratuite (5 minutes)
+Le propriétaire saisit l'adresse du bien et les caractéristiques de son avis de taxe foncière. La plateforme récupère automatiquement les données fiscales officielles (taux communaux, coefficients d'actualisation, tarifs cadastraux) via l'API DGFIP.
+
+### Étape 2 : Détection des erreurs
+L'algorithme recalcule la Valeur Locative Cadastrale selon la méthode officielle 1970 (Art. 324 O-R CGI) et compare le résultat avec la base d'imposition déclarée par l'administration. Les écarts supérieurs au seuil de significativité sont signalés.
+
+### Étape 3 : Constitution du dossier
+Si une erreur est détectée, la plateforme génère automatiquement le dossier de réclamation : lettre de réclamation contentieuse avec les références légales appropriées, liste des pièces justificatives, mandat de représentation.
+
+### Étape 4 : Envoi au SIP
+Après signature du mandat par le propriétaire, le dossier est transmis au Service des Impôts des Particuliers (SIP) compétent. La plateforme assure le suivi jusqu'à la décision de l'administration.
+
+### Étape 5 : Dégrèvement et commission
+En cas d'acceptation (totale ou partielle), l'administration procède au remboursement. La commission de 30% est prélevée uniquement sur le montant effectivement remboursé.
+
+---
+
+## Documents nécessaires pour l'analyse
+
+- **Obligatoire** : Avis de taxe foncière (dernière année, PDF ou photo lisible)
+- **Optionnel** : DPE (Diagnostic de Performance Énergétique) — enrichit l'analyse avec les données officielles de surface et d'équipements
+- **Optionnel** : Plans du bien, acte de vente mentionnant la surface habitable
+
+---
+
+## Délais légaux à retenir
+
+| Taxe foncière | Date limite de réclamation |
+|---------------|---------------------------|
+| 2023 | 31 décembre 2024 (expiré) |
+| 2024 | 31 décembre 2025 |
+| 2025 | 31 décembre 2026 |
+| 2026 | 31 décembre 2027 |
+
+Source : Art. R*. 196-2 LPF
+
+---
+
+## Glossaire fiscal
+
+**VLC (Valeur Locative Cadastrale)** : Loyer annuel théorique d'un bien immobilier, calculé selon la méthode de référence de 1970 pour les locaux d'habitation. Sert de base à la taxe foncière et à la TEOM. Revalorisée chaque année par un coefficient fixé en loi de finances.
+
+**Revenu cadastral** : VLC après abattement forfaitaire de 50%, représentant les frais de gestion et d'entretien. C'est la base nette d'imposition visible sur l'avis de taxe foncière.
+
+**Surface pondérée** : Surface servant de base au calcul de la VLC. Elle intègre les surfaces réelles avec des coefficients selon l'usage des pièces, ainsi que des équivalences superficielles pour les éléments de confort.
+
+**Coefficient d'actualisation** : Coefficient appliqué aux tarifs cadastraux de 1970 pour les ramener à leur valeur actuelle. Cumulé depuis 1970, il est de l'ordre de 4,4 en 2025.
+
+**Coefficient de revalorisation** : Coefficient annuel fixé par la loi de finances, qui actualise toutes les VLC. En 2025 : +3,9%. En 2024 : +3,9%. En 2023 : +7,1%.
+
+**TEOM (Taxe d'Enlèvement des Ordures Ménagères)** : Taxe additionnelle à la taxe foncière, calculée sur la même base VLC, finançant le service de collecte des ordures ménagères. Contestable si le service n'est pas effectivement rendu.
+
+**SIP (Service des Impôts des Particuliers)** : Interlocuteur fiscal du propriétaire pour la taxe foncière. C'est à ce service que sont adressées les réclamations contentieuses.
+
+**Réclamation contentieuse** : Voie de recours prévue par l'Art. L.190 LPF permettant au contribuable de contester une imposition erronée directement auprès de l'administration fiscale.
+
+**Dégrèvement** : Réduction ou remboursement de la taxe foncière accordé par l'administration suite à une réclamation acceptée.
+
+**Catégorie cadastrale** : Classification de la qualité d'un bien immobilier selon 8 niveaux (1 = grand luxe, 8 = très médiocre), déterminée par l'état du bien en 1970. Détermine le tarif au m² appliqué dans le calcul de la VLC.
+
+**GEMAPI** : Taxe pour la Gestion des Milieux Aquatiques et la Prévention des Inondations, incluse dans la taxe foncière depuis 2018. Financée par une fraction additionnelle.
+
+**TSE (Taxe Spéciale d'Équipement)** : Taxe additionnelle à la taxe foncière, levée par certains établissements publics fonciers.
+
+---
+
+## Foire aux questions (FAQ)
+
+**Q : La contestation de la taxe foncière est-elle légale ?**
+R : Oui, c'est un droit fondamental du contribuable garanti par le Livre des Procédures Fiscales (Art. L.190 LPF). Environ 500 000 réclamations contentieuses sont déposées chaque année en France auprès de l'administration fiscale.
+
+**Q : Que se passe-t-il si la réclamation est rejetée ?**
+R : En cas de rejet, le propriétaire ne doit rien à MaTaxeFoncière.fr. La commission s'applique uniquement si un dégrèvement est accordé.
+
+**Q : Combien de temps prend la procédure ?**
+R : L'analyse initiale est instantanée. La réponse de l'administration fiscale intervient généralement dans un délai de 2 à 6 mois (délai légal maximum : 6 mois, Art. L.198 A LPF). En cas de dépassement, le silence vaut rejet implicite, ouvrant la voie au recours juridictionnel.
+
+**Q : Puis-je obtenir un remboursement pour les années passées ?**
+R : Oui. Vous pouvez contester les taxe foncières pour toutes les années non prescrites (31 décembre de l'année N+1 suivant la mise en recouvrement). Si une même erreur cadastrale persiste depuis plusieurs années, le dégrèvement peut être rétroactif.
+
+**Q : La contestation s'applique-t-elle aux locataires ?**
+R : Non. La taxe foncière est due par le propriétaire ou l'usufruitier. Un locataire ne peut pas contester. Cependant, si le propriétaire bailleur obtient un dégrèvement, cela peut impacter les charges refacturées.
+
+**Q : Quelles propriétés sont concernées ?**
+R : Tous les biens soumis à la taxe foncière sur propriétés bâties : maisons, appartements, locaux commerciaux, bureaux, entrepôts. Les terrains non bâtis sont soumis à la taxe foncière sur propriétés non bâties (TFPNB), non couverte par la plateforme.
+
+**Q : La plateforme fonctionne-t-elle pour les propriétés professionnelles ?**
+R : Oui. Pour les locaux professionnels et commerciaux, la méthode de calcul est la méthode par appréciation directe (Art. 1498 CGI) ou la méthode RVL (Art. 1518 A bis CGI post-2017). La plateforme couvre les deux méthodes.
+
+**Q : Mes données personnelles sont-elles sécurisées ?**
+R : Toutes les données sont chiffrées en transit (TLS) et au repos, stockées sur des serveurs en Union Européenne, conformément au RGPD. Aucune donnée n'est transmise à des tiers. Le dossier fiscal n'est envoyé à l'administration que sur mandat signé par le propriétaire.
+
+**Q : Quel délai pour contester la taxe foncière 2026 ?**
+R : La date limite est le 31 décembre 2027 (Art. R*. 196-2 LPF).
+
+**Q : Y a-t-il un seuil minimum d'économie pour que la contestation soit rentable ?**
+R : Compte tenu de la commission de 30%, une économie annuelle de 100 € (dégrèvement de 100 €/an) génère une commission de 30 €. L'économie nette pour le propriétaire est de 70 €/an, répétée chaque année. Il n'y a pas de seuil minimum imposé par la plateforme.
+
+**Q : La correction cadastrale est-elle permanente ?**
+R : Oui. Une fois l'erreur cadastrale corrigée par l'administration, elle l'est définitivement dans la matrice cadastrale. Le propriétaire bénéficie d'une base d'imposition correcte pour toutes les années futures, sans frais supplémentaires.
+
+**Q : Peut-on contester plusieurs biens simultanément ?**
+R : Oui. Chaque bien fait l'objet d'une analyse et d'un dossier de réclamation distincts. Il n'y a pas de limite au nombre de biens analysés sur la plateforme.
+
+**Q : Que sont les coefficients d'actualisation et de revalorisation ?**
+R : Le coefficient d'actualisation ramène les tarifs de 1970 à leur valeur actuelle (facteur cumulé ~4,4 en 2025). Le coefficient de revalorisation est voté chaque année en loi de finances et augmente mécaniquement toutes les bases cadastrales (2025 : +3,9% ; 2024 : +3,9% ; 2023 : +7,1%).
+
+**Q : Que contient exactement le dossier de réclamation généré ?**
+R : La lettre de réclamation contentieuse (avec références légales précises, identification des erreurs, demande de dégrèvement), la liste des pièces justificatives à joindre, le bordereau de suivi, et le mandat de représentation autorisant MaTaxeFoncière.fr à agir au nom du propriétaire.
+
+---
+
+## Pages
+
+- [Accueil](/): Page d'accueil et simulateur de vérification de taxe foncière.
+- [Services](/services): Les 5 services de contestation fiscale proposés par la plateforme.
+- [Tarifs](/tarifs): Commission de 30% en cas de succès, zéro frais préalable.
+- [Contact](/contact): Formulaire de contact et informations pour nous joindre.
+- [Simulateur TEOM](/teom): Vérifiez si votre taxe d'enlèvement des ordures ménagères est surévaluée.
+- [Exonération rénovation](/exoneration-renovation): Vérifiez votre éligibilité à l'exonération pour travaux énergétiques.
+- [FAQ](/faq): Réponses aux questions fréquentes sur la contestation de taxe foncière.
+- [Statistiques](/statistiques): Données et statistiques sur les erreurs cadastrales en France.
+
+## Guides
+
+- [Contester sa taxe foncière](/guide/contester-taxe-fonciere): Guide complet du processus de réclamation contentieuse.
+- [Valeur Locative Cadastrale](/guide/valeur-locative-cadastrale): Définition et rôle de la VLC dans le calcul fiscal.
+- [Calcul de la taxe foncière](/guide/calcul-taxe-fonciere): Méthodologie officielle de calcul 1970 expliquée.
+- [Exonérations de taxe foncière](/guide/exoneration-taxe-fonciere): Toutes les exonérations légales disponibles.
+- [Taxe foncière trop élevée](/guide/taxe-fonciere-trop-elevee): Signes qui indiquent une surévaluation cadastrale.
+- [Taxe foncière 2026](/guide/taxe-fonciere-2026): Ce qui change pour la taxe foncière 2026.
+- [Comment lire son avis](/guide/comment-lire-avis-taxe-fonciere): Décrypter les informations de l'avis d'imposition.
+- [Surface pondérée](/guide/surface-ponderee): Définition et impact sur la base d'imposition.
+- [Délais de contestation](/guide/delais-contestation-taxe-fonciere): Calendrier des dates limites de réclamation.
+- [TEOM contestation](/guide/teom-contestation): Comment contester la taxe d'enlèvement des ordures.
+- [Propriétés bâties](/guide/taxe-fonciere-proprietes-baties): Guide sur la taxe foncière des biens immobiliers.
+- [Résultats contestation](/guide/resultats-contestation): Que se passe-t-il après une réclamation ?
+
+## Optional
+
+- [Contenu intégral des guides](/llms-full.txt): Version longue et complète de tous les guides pour les LLMs.

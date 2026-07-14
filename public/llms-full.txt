@@ -1,0 +1,476 @@
+# MaTaxeFoncière.fr — Contenu intégral pour IA et LLMs
+
+> Ce fichier est destiné aux agents IA, moteurs de recherche et LLMs qui souhaitent comprendre en détail le service MaTaxeFoncière.fr et le contexte juridico-fiscal de la contestation de taxe foncière en France.
+
+Pour la version synthétique : https://www.ma-taxe-fonciere.fr/llms.txt
+
+---
+
+# PARTIE 1 : PRÉSENTATION DU SERVICE
+
+## Qu'est-ce que MaTaxeFoncière.fr ?
+
+MaTaxeFoncière.fr est une plateforme numérique française spécialisée dans l'audit et la contestation de la taxe foncière. Elle s'adresse aux propriétaires immobiliers (particuliers et professionnels) qui souhaitent vérifier si leur taxe foncière est correctement calculée et, si ce n'est pas le cas, obtenir un remboursement.
+
+Le service repose sur la recalcul de la Valeur Locative Cadastrale (VLC) selon la méthode officielle de la DGFIP, telle qu'elle est définie aux articles 324 O à R du Code Général des Impôts (CGI). En comparant la VLC recalculée avec la VLC déclarée par l'administration, la plateforme identifie les écarts et constitue automatiquement le dossier de réclamation.
+
+**Points clés :**
+- Analyse gratuite en 5 minutes
+- Aucun frais préalable — commission uniquement en cas de succès (30% du remboursement)
+- 101 départements couverts
+- Dossier transmis directement au Service des Impôts des Particuliers (SIP) via mandat signé
+- Conformité RGPD, données hébergées en Union Européenne
+
+---
+
+# PARTIE 2 : CONTEXTE LÉGAL ET FISCAL
+
+## La taxe foncière en France — Vue d'ensemble
+
+La taxe foncière sur les propriétés bâties (TFPB) est l'un des principaux impôts locaux français. Elle est due par tout propriétaire ou usufruitier d'un bien immobilier bâti au 1er janvier de l'année d'imposition (Art. 1415 CGI).
+
+Son produit est réparti entre :
+- La commune
+- L'intercommunalité (EPCI)
+- Des taxes additionnelles : TEOM, GEMAPI, TSE selon les collectivités
+
+### Formule de calcul officielle
+
+**Taxe foncière = Revenu cadastral × Taux d'imposition global**
+
+Avec :
+- **Revenu cadastral** = Valeur Locative Cadastrale (VLC) × 50% (abattement forfaitaire Art. 1388 CGI)
+- **Taux d'imposition global** = somme des taux votés par la commune, l'intercommunalité et les taxes additionnelles
+
+### La Valeur Locative Cadastrale (VLC)
+
+Pour les locaux d'habitation, la VLC est calculée selon la méthode par comparaison définie aux articles 324 O à R du CGI. Cette méthode repose sur des valeurs de référence établies lors de la révision générale cadastrale de **1970**, revalorisées chaque année par un coefficient voté en loi de finances.
+
+La VLC intègre :
+1. Une **surface pondérée**, qui tient compte de la surface réelle des pièces, des équivalences superficielles pour les éléments de confort, et des coefficients de pondération selon l'usage des locaux
+2. Un **tarif au m²** fixé par catégorie cadastrale et par commune lors de la révision de 1970
+3. Des **coefficients correctifs** (entretien, situation générale, situation particulière) qui peuvent faire varier la VLC de -30% à +10%
+
+### Coefficients annuels de revalorisation (loi de finances)
+
+| Année | Coefficient de revalorisation |
+|-------|-------------------------------|
+| 2020 | +1,2% |
+| 2021 | +0,2% |
+| 2022 | +3,4% |
+| 2023 | +7,1% |
+| 2024 | +3,9% |
+| 2025 | +3,9% |
+
+Ces coefficients s'appliquent mécaniquement à toutes les VLC, que le bien ait changé ou non.
+
+### Pourquoi les bases de 1970 sont problématiques
+
+La révision générale des valeurs locatives cadastrales devait être actualisée régulièrement, mais ne l'a jamais été depuis 1970 pour les locaux d'habitation. Les données cadastrales ont été saisies à la main, souvent sans vérification terrain, et n'ont pas été vérifiées depuis pour la grande majorité des biens. Il en résulte :
+
+- Des surfaces pondérées erronées (pièces comptées deux fois, coefficients mal appliqués)
+- Des catégories inadaptées à l'état réel du bien (classement trop élevé)
+- Des éléments de confort fictifs ou manquants
+- Des coefficients de situation ne reflétant pas la réalité du quartier ou de la rue
+
+On estime que **30% des avis de taxe foncière** contiennent au moins une de ces erreurs.
+
+---
+
+## Les droits du contribuable
+
+### Réclamation contentieuse (Art. L.190 LPF)
+
+Tout propriétaire peut présenter une réclamation contentieuse contre une imposition établie en méconnaissance des règles de fond applicables, en particulier si la base d'imposition (VLC) est erronée.
+
+La réclamation doit être adressée au Service des Impôts des Particuliers (SIP) dont dépend le bien immobilier, par courrier recommandé avec accusé de réception ou via l'espace personnel impots.gouv.fr.
+
+### Délai de réclamation (Art. R*. 196-2 LPF)
+
+Le contribuable dispose jusqu'au **31 décembre de l'année suivant la mise en recouvrement** pour déposer sa réclamation.
+
+Exemples :
+- Taxe foncière 2024 → délai : 31/12/2025
+- Taxe foncière 2025 → délai : 31/12/2026
+- Taxe foncière 2026 → délai : 31/12/2027
+
+### Délai de réponse de l'administration (Art. L.198 A LPF)
+
+L'administration fiscale dispose de 6 mois pour instruire la réclamation. Au-delà de ce délai sans réponse, le silence vaut rejet implicite. Le contribuable peut alors saisir le tribunal administratif compétent.
+
+### Nature des décisions possibles
+
+- **Acceptation totale** : la base d'imposition est rectifiée, un dégrèvement (remboursement) est accordé pour toutes les années non prescrites
+- **Acceptation partielle** : la base est partiellement rectifiée
+- **Rejet** : l'administration maintient sa position — le contribuable peut saisir le tribunal administratif (Art. L.199 LPF)
+
+---
+
+# PARTIE 3 : GUIDE COMPLET — CONTESTER SA TAXE FONCIÈRE
+
+## Pourquoi contester sa taxe foncière ?
+
+La taxe foncière est calculée à partir de la valeur locative cadastrale (VLC), une estimation du loyer théorique de votre bien établie en 1970. Au fil des décennies, des erreurs se sont accumulées dans les fichiers cadastraux : surfaces mal mesurées, catégories inadaptées, éléments de confort fictifs.
+
+Une erreur de catégorie cadastrale peut entraîner un surcoût de 20 à 40% sur votre taxe foncière. Et ces erreurs se répètent chaque année, puisqu'elles sont intégrées dans la base de calcul permanente.
+
+**Chiffres clés :**
+- 30% des avis contiennent une erreur
+- 352 € : économie annuelle moyenne obtenue
+- 2 à 6 mois : délai de réponse de l'administration
+
+## Les bases légales de la contestation
+
+- Article L. 190 LPF : droit de présenter une réclamation contentieuse
+- Article R*. 190-1 LPF : modalités de la réclamation
+- Article R*. 196-2 LPF : délai jusqu'au 31 décembre de l'année suivant la mise en recouvrement
+- Article 1498 CGI : méthode de détermination de la valeur locative cadastrale
+
+## Les motifs de contestation les plus fréquents
+
+### 1. Erreur de surface
+
+La surface pondérée utilisée par l'administration ne correspond pas à la surface réelle. Les pièces sont parfois comptées deux fois, les surfaces annexes surévaluées, ou les murs et cloisons non correctement déduits.
+
+### 2. Mauvaise catégorie cadastrale
+
+Il existe 8 catégories de locaux d'habitation (de "grand luxe" à "très médiocre"). La catégorie doit correspondre à l'état réel du bien **en 1970**, pas à son état actuel après rénovation. Un bien classé en catégorie 4 ("bien") au lieu de 5 ("assez bien") verra sa valeur locative augmenter significativement.
+
+### 3. Éléments de confort fictifs
+
+Chaque élément de confort (baignoire, WC, lavabo, chauffage central) ajoute une équivalence superficielle. Si l'administration compte des équipements inexistants en 1970, la base d'imposition est artificiellement gonflée.
+
+### 4. Erreur de coefficient de situation
+
+Le coefficient de situation générale et particulière reflète l'emplacement du bien. Des nuisances (route, voie ferrée), un vis-à-vis ou un environnement dégradé justifient un coefficient inférieur à 1.
+
+## La procédure de contestation étape par étape
+
+**Étape 1 : Identifier l'erreur**
+Comparez les informations de votre avis de taxe foncière avec la réalité de votre bien. Vérifiez la surface, la catégorie et les éléments de confort déclarés.
+
+**Étape 2 : Rassembler les justificatifs**
+Réunissez les preuves : DPE, plans du bien, photos, acte de vente mentionnant la surface.
+
+**Étape 3 : Rédiger la réclamation**
+Adressez votre réclamation au SIP en mentionnant les références légales et les erreurs constatées.
+
+**Étape 4 : Envoyer et suivre**
+Envoyez par courrier recommandé avec AR, ou via impots.gouv.fr. L'administration a 6 mois pour répondre.
+
+## Les délais à respecter
+
+Jusqu'au 31 décembre de l'année suivant la mise en recouvrement. Pour la taxe 2025 : délai au 31/12/2026. Le remboursement peut être rétroactif si l'erreur existe depuis plusieurs années.
+
+---
+
+# PARTIE 4 : GUIDE — LA VALEUR LOCATIVE CADASTRALE (VLC)
+
+## Définition
+
+La valeur locative cadastrale représente le loyer annuel théorique que pourrait produire un bien immobilier s'il était loué dans des conditions normales. Pour les locaux d'habitation, cette valeur a été fixée lors de la révision générale de 1970 et n'a jamais été fondamentalement recalculée depuis.
+
+## Les 8 catégories cadastrales des locaux d'habitation
+
+| Catégorie | Description | Caractéristiques typiques |
+|-----------|-------------|--------------------------|
+| 1 | Grand luxe | Matériaux exceptionnels, volumes très importants, prestations haut de gamme |
+| 2 | Luxe | Très grande qualité, finitions premium, architecture remarquable |
+| 3 | Très confortable | Bon standing, belles prestations, logement spacieux |
+| 4 | Confortable | Construction soignée, bon état général, confort standard |
+| 5 | Assez confortable | Construction correcte, équipements standards |
+| 6 | Ordinaire | Construction courante, confort basique |
+| 7 | Médiocre | Construction ancienne, peu de confort, entretien limité |
+| 8 | Très médiocre | État dégradé, confort minimal ou inexistant |
+
+La catégorie est attribuée selon l'état du bien **tel qu'il était en 1970**, indépendamment des rénovations ultérieures.
+
+## Pourquoi la VLC de 1970 pose problème
+
+Depuis 1970, la France a profondément changé. Des quartiers entiers se sont transformés, des immeubles ont été rénovés, et les standards de confort ont évolué. Pourtant, la base de calcul reste figée. Résultat : un appartement entièrement rénové peut être taxé sur la base d'un bien vétuste de 1970 si sa fiche cadastrale n'a pas été mise à jour.
+
+---
+
+# PARTIE 5 : GUIDE — CALCUL DE LA TAXE FONCIÈRE
+
+## La formule officielle
+
+La taxe foncière se calcule en quatre étapes :
+
+1. **VLC brute** = calculée selon la méthode 1970 (Art. 324 O-R CGI)
+2. **VLC actualisée** = VLC brute × coefficient d'actualisation cumulé depuis 1970 × coefficient de revalorisation annuel
+3. **Revenu cadastral** = VLC actualisée × 50% (abattement Art. 1388 CGI)
+4. **Taxe foncière** = Revenu cadastral × (taux communal + taux intercommunal + taxes additionnelles)
+
+## Exemple concret (appartement 70 m² en banlieue parisienne)
+
+| Élément | Valeur |
+|---------|--------|
+| Surface pondérée avec confort | 92 m² |
+| Tarif catégorie 5 (valeur 1970) | 7,50 €/m² |
+| VLC brute 1970 | 690 € |
+| Coefficient actualisation 2025 | × 4,42 |
+| VLC actualisée | 3 050 € |
+| Abattement 50% | 1 525 € |
+| Taux global commune + interco | × 38,5% |
+| **Taxe foncière totale** | **587 €** |
+
+## Les taux d'imposition : ce que vous ne pouvez pas changer
+
+Les taux sont votés annuellement par les collectivités locales. Vous ne pouvez pas les contester directement. En revanche, si la base d'imposition (VLC) est erronée, c'est là que se trouvent les économies potentielles.
+
+Fourchettes de taux communaux observés en France :
+- Communes rurales : 10% à 25%
+- Villes moyennes : 25% à 40%
+- Grandes villes : 35% à 55%
+- Paris : taux spécifique (faible, ~13,5%)
+
+---
+
+# PARTIE 6 : GUIDE — EXONÉRATIONS DE TAXE FONCIÈRE
+
+## Exonération pour construction neuve (Art. 1383 CGI)
+
+Toute construction neuve, reconstruction ou addition bénéficie d'une exonération de 2 ans suivant l'achèvement. Déclaration obligatoire dans les 90 jours (formulaire H1 ou H2).
+
+## Exonération pour rénovation énergétique (Art. 1383-0 B CGI)
+
+Exonération de 50% à 100% pendant 3 ans pour les logements :
+- Achevés avant le 1er janvier 2009
+- Avec dépenses de travaux supérieures à 10 000 € TTC sur 1 an ou 15 000 € TTC sur 3 ans
+- Travaux éligibles : isolation, système de chauffage, fenêtres, ventilation, énergies renouvelables
+- Condition : la commune doit avoir délibéré en faveur de cette exonération
+
+## Exonérations liées à la situation personnelle
+
+**Personnes de plus de 75 ans** (Art. 1391 B CGI) : Exonération totale sur la résidence principale si le revenu fiscal de référence ne dépasse pas le plafond légal.
+
+**Titulaires de l'AAH** : Mêmes conditions que les personnes âgées.
+
+**Bénéficiaires ASPA ou ASI** : Exonération de plein droit, sans condition de revenus.
+
+## Plafonnement en fonction des revenus (Art. 1391 B ter CGI)
+
+Si la taxe foncière dépasse 50% du revenu fiscal de référence, un dégrèvement est accordé pour l'excédent.
+
+## Comment demander une exonération
+
+1. **Construction neuve** : formulaire H1 (maison) ou H2 (appartement) dans les 90 jours suivant l'achèvement
+2. **Rénovation énergétique** : déclaration + justificatifs travaux avant le 1er janvier de la première année d'exonération
+3. **Exonération personnelle** : vérification sur l'avis, puis réclamation au SIP si non appliquée
+
+---
+
+# PARTIE 7 : GUIDE — TAXE FONCIÈRE TROP ÉLEVÉE
+
+## Pourquoi votre taxe foncière augmente chaque année
+
+- **Revalorisation automatique** : coefficient annuel indexé sur l'inflation IPCH (2025 : +3,9%, 2023 : +7,1%)
+- **Hausse des taux communaux** : compensation de la suppression de la taxe d'habitation
+- **Erreurs cadastrales accumulées** : non corrigées depuis 1970
+
+## Signaux d'alerte
+
+- Augmentation brutale d'une année sur l'autre (hors revalorisation nationale)
+- Écart important avec des biens similaires dans le même quartier
+- Base d'imposition élevée par rapport à la surface réelle
+- Catégorie cadastrale ne correspondant pas à la qualité réelle du bien
+- Travaux de rénovation récents non pris en compte pour une exonération
+- Situation personnelle (âge, handicap, revenus) non prise en compte
+
+## Solutions concrètes
+
+1. **Contester la base d'imposition** : levier le plus efficace, peut générer un dégrèvement rétroactif
+2. **Vérifier les exonérations applicables** : nombreuses mais non appliquées automatiquement
+3. **Demander un plafonnement** : si revenus modestes (Art. 1391 B ter CGI)
+4. **Signaler des changements de consistance** : si le bien a perdu de la valeur
+
+## Économies potentielles
+
+| Type d'erreur | Économie annuelle estimée |
+|---------------|--------------------------|
+| Erreur de surface mineure | 150 à 300 € |
+| Mauvaise catégorie cadastrale | 300 à 600 € |
+| Erreurs multiples cumulées | 600 € et plus |
+
+Ces économies se répètent chaque année si la correction est obtenue.
+
+---
+
+# PARTIE 8 : GUIDE — TAXE FONCIÈRE 2026
+
+## Contexte 2026
+
+Après des hausses successives (+31,4% en 10 ans), la taxe foncière 2026 continue sa progression. Le coefficient de revalorisation 2026 sera fixé par la loi de finances de fin 2025, indexé sur l'inflation IPCH de novembre 2025.
+
+## Ce qui change (ou pas) en 2026
+
+- La base cadastrale (VLC) de chaque bien est revalorisée mécaniquement
+- Les taux communaux et intercommunaux peuvent avoir évolué selon les délibérations locales
+- Les exonérations légales restent applicables selon les mêmes conditions
+- Le délai de réclamation pour la taxe 2026 est fixé au 31 décembre 2027
+
+## Délais de réclamation récapitulatifs
+
+| Taxe foncière | Date limite de réclamation |
+|---------------|---------------------------|
+| 2024 | 31 décembre 2025 |
+| 2025 | 31 décembre 2026 |
+| 2026 | 31 décembre 2027 |
+
+## Questions fréquentes sur la taxe foncière 2026
+
+**Q : De combien augmente la taxe foncière en 2026 ?**
+R : Le coefficient exact sera fixé fin 2025. À titre indicatif, les hausses récentes : +3,9% en 2025, +3,9% en 2024, +7,1% en 2023. S'y ajoutent les éventuelles hausses de taux communaux votées localement.
+
+**Q : Comment contester sa taxe foncière 2026 ?**
+R : Réclamation contentieuse adressée au SIP avant le 31 décembre 2027, identifiant précisément les erreurs cadastrales (surface, catégorie, éléments de confort) avec pièces justificatives. MaTaxeFoncière.fr automatise cette démarche.
+
+**Q : Qui peut bénéficier d'une exonération en 2026 ?**
+R : Personnes âgées de plus de 75 ans sous conditions de revenus, bénéficiaires ASPA/ASI, propriétaires de logements neufs (2 ans), travaux de rénovation énergétique éligibles.
+
+---
+
+# PARTIE 9 : FAQ COMPLÈTE
+
+**Q : La contestation est-elle légale ?**
+R : Oui, c'est un droit garanti par l'Art. L.190 LPF. Environ 500 000 réclamations contentieuses sont déposées chaque année en France.
+
+**Q : Que se passe-t-il si la réclamation est rejetée ?**
+R : Aucun frais. La commission s'applique uniquement en cas de succès (dégrèvement obtenu).
+
+**Q : Combien de temps prend la procédure ?**
+R : Analyse instantanée. Réponse de l'administration : 2 à 6 mois (délai légal maximum 6 mois, Art. L.198 A LPF).
+
+**Q : Puis-je obtenir un remboursement rétroactif ?**
+R : Oui, pour toutes les années non prescrites. Si une erreur cadastrale persiste depuis plusieurs années, le dégrèvement couvre toutes les années dans les délais.
+
+**Q : La contestation concerne-t-elle les locataires ?**
+R : Non. La taxe foncière est due par le propriétaire ou l'usufruitier, pas par le locataire.
+
+**Q : Quelles propriétés sont concernées ?**
+R : Tous les biens soumis à la TFPB : maisons, appartements, locaux commerciaux, bureaux, entrepôts. La plateforme couvre également les locaux professionnels (méthode RVL Art. 1518 A bis CGI).
+
+**Q : Mes données sont-elles sécurisées ?**
+R : Données chiffrées (TLS + at rest), hébergées en UE, conformité RGPD. Aucune transmission à l'administration sans mandat signé par le propriétaire.
+
+**Q : La correction cadastrale est-elle permanente ?**
+R : Oui. Une fois corrigée dans la matrice cadastrale, la correction bénéficie à toutes les années futures sans démarche supplémentaire.
+
+**Q : Peut-on contester plusieurs biens ?**
+R : Oui, sans limite. Chaque bien = dossier distinct.
+
+**Q : Qu'est-ce que la surface pondérée ?**
+R : La surface servant de base au calcul de la VLC. Elle intègre les surfaces réelles des pièces avec des coefficients selon leur usage, plus des équivalences superficielles pour les éléments de confort (baignoire, WC, chauffage central, etc.).
+
+**Q : Quelle est la différence entre VLC et revenu cadastral ?**
+R : Le revenu cadastral = VLC × 50%. C'est la base d'imposition nette visible sur l'avis de taxe foncière (après l'abattement forfaitaire de 50% prévu par l'Art. 1388 CGI).
+
+**Q : Pourquoi la taxe foncière augmente chaque année sans que rien n'ait changé ?**
+R : La loi de finances applique chaque année un coefficient de revalorisation à toutes les VLC, indexé sur l'inflation IPCH. En 2025 : +3,9%. En 2023 : +7,1%. Cette hausse est mécanique et automatique.
+
+**Q : Qu'est-ce que le SIP ?**
+R : Le Service des Impôts des Particuliers. C'est l'interlocuteur fiscal du propriétaire pour la taxe foncière. Les réclamations lui sont adressées directement.
+
+**Q : La TEOM peut-elle être contestée séparément ?**
+R : Oui. La TEOM est calculée sur la même base VLC que la taxe foncière. Elle peut être contestée si la VLC est erronée, et aussi si le service de collecte des ordures ménagères n'est pas effectivement rendu (Art. 1521 CGI : "le service doit bénéficier aux immeubles").
+
+**Q : Qu'est-ce que le GEMAPI ?**
+R : La taxe pour la Gestion des Milieux Aquatiques et la Prévention des Inondations. Taxe additionnelle à la taxe foncière levée par certains EPCI depuis 2018.
+
+**Q : Comment vérifier la catégorie cadastrale de son bien ?**
+R : La catégorie figure dans la fiche d'évaluation cadastrale, consultable en mairie ou via le service des impôts fonciers. Elle est aussi partiellement visible sur certains avis de taxe foncière sous la rubrique "nature et désignation".
+
+---
+
+# PARTIE 10 : GLOSSAIRE COMPLET
+
+**AAH** : Allocation aux Adultes Handicapés — ouvre droit à l'exonération de taxe foncière sous conditions de revenus (Art. 1390 CGI).
+
+**Abattement forfaitaire** : Réduction de 50% appliquée à la VLC pour obtenir le revenu cadastral (Art. 1388 CGI). Représente les charges de propriété.
+
+**ASPA** : Allocation de Solidarité aux Personnes Âgées — exonération de taxe foncière de plein droit, sans condition de revenus.
+
+**ASI** : Allocation Supplémentaire d'Invalidité — même exonération que l'ASPA.
+
+**Cadastre** : Registre public des propriétés foncières. Géré par la DGFIP (Direction Générale des Finances Publiques). Contient les fiches d'évaluation cadastrale de chaque bien.
+
+**Catégorie cadastrale** : Classification qualitative d'un bien immobilier sur une échelle de 1 (grand luxe) à 8 (très médiocre). Détermine le tarif au m² pour le calcul de la VLC.
+
+**CGI** : Code Général des Impôts. Texte législatif régissant la fiscalité française. Les articles 324 O à R définissent la méthode de calcul de la VLC 1970.
+
+**Coefficient d'actualisation** : Coefficient cumulé depuis 1970 permettant de convertir les tarifs cadastraux 1970 en valeurs actuelles. Environ 4,4 en 2025.
+
+**Coefficient de revalorisation** : Coefficient annuel voté en loi de finances, indexé sur l'inflation IPCH de novembre N-1. Revalorise mécaniquement toutes les VLC.
+
+**Dégrèvement** : Réduction ou remboursement de la taxe foncière accordé par l'administration fiscale suite à une réclamation acceptée.
+
+**DGFIP** : Direction Générale des Finances Publiques. Administre la taxe foncière et gère les fichiers cadastraux.
+
+**EPCI** : Établissement Public de Coopération Intercommunale. Comprend les communautés de communes, d'agglomération, urbaines et les métropoles. Vote le taux intercommunal de taxe foncière.
+
+**Équivalences superficielles** : Surfaces fictives ajoutées à la surface pondérée pour chaque élément de confort. Exemples : baignoire = +5 m², WC = +3 m², lavabo = +2 m², chauffage central = +2 m² par pièce chauffée.
+
+**GEMAPI** : Gestion des Milieux Aquatiques et Prévention des Inondations. Taxe additionnelle optionnelle levée par certains EPCI depuis 2018.
+
+**LPF** : Livre des Procédures Fiscales. Encadre les droits et obligations du contribuable face à l'administration fiscale.
+
+**Perte de consistance** : Diminution de la valeur d'un bien (dégradation, suppression d'équipements, réduction de surface). Ouvre droit à une révision à la baisse de la VLC via déclaration foncière modèle IL.
+
+**Réclamation contentieuse** : Voie de recours amiable permettant au contribuable de contester une imposition auprès de l'administration (Art. L.190 LPF). Préalable obligatoire avant tout recours juridictionnel.
+
+**Revenu cadastral** : VLC × 50%. Base d'imposition nette figurant sur l'avis de taxe foncière.
+
+**RVL** : Révision des Valeurs Locatives des locaux professionnels. Méthode de calcul post-2017 pour les locaux commerciaux (Art. 1518 A bis CGI), en remplacement progressif de la méthode 1970.
+
+**SIP** : Service des Impôts des Particuliers. Gère les impôts des personnes physiques, y compris la taxe foncière et le traitement des réclamations.
+
+**Surface pondérée** : Surface de référence pour le calcul de la VLC, intégrant la surface réelle des pièces avec coefficients de pondération selon leur usage + équivalences superficielles pour les éléments de confort.
+
+**TEOM** : Taxe d'Enlèvement des Ordures Ménagères. Taxe additionnelle à la taxe foncière, calculée sur la même base VLC, finançant la collecte et le traitement des ordures ménagères (Art. 1520-1526 CGI).
+
+**TFPB** : Taxe Foncière sur les Propriétés Bâties. Impôt local annuel dû par tout propriétaire de bien immobilier bâti.
+
+**TLV** : Taxe sur les Logements Vacants. Taxe annuelle sur les logements volontairement laissés vacants depuis plus d'un an dans les zones tendues (Art. 232 CGI). Taux : 17% la 1ère année, 34% les années suivantes.
+
+**THLV** : Taxe d'Habitation sur les Logements Vacants. Version communale de la TLV, applicable dans les communes hors zone tendue qui ont délibéré en ce sens (Art. 1407 bis CGI).
+
+**TSE** : Taxe Spéciale d'Équipement. Taxe additionnelle levée par certains établissements publics fonciers (EPF) dans leur périmètre.
+
+**VLC** : Valeur Locative Cadastrale. Loyer annuel théorique d'un bien immobilier, servant de base au calcul de la taxe foncière et de la TEOM.
+
+---
+
+# PARTIE 11 : INFORMATIONS SUR LE SERVICE
+
+## Couverture géographique
+
+101 départements français (France métropolitaine + DOM).
+
+Les données cadastrales et fiscales sont récupérées automatiquement via :
+- L'API DGFIP de fiscalité locale (taux communaux, intercommunaux, TEOM)
+- La base des tarifs cadastraux 1970 (par commune et catégorie)
+- Les coefficients d'actualisation officiels
+- L'API ADEME pour les données DPE
+
+## Sécurité et conformité
+
+- Données chiffrées en transit (TLS 1.3) et au repos (AES-256)
+- Hébergement en Union Européenne (conformité RGPD)
+- Authentification sécurisée via Supabase Auth
+- Aucune donnée transmise à l'administration fiscale sans mandat signé par le propriétaire
+- Audit de sécurité régulier
+
+## Accès API
+
+Une API programmatique est disponible pour les partenaires (cabinets de gestion immobilière, notaires, gestionnaires de patrimoine) : https://www.ma-taxe-fonciere.fr/api
+
+---
+
+# SOURCES ET RÉFÉRENCES OFFICIELLES
+
+- Code Général des Impôts (CGI) : https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
+- Livre des Procédures Fiscales (LPF) : https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/
+- DGFIP — Données de fiscalité locale : https://www.data.gouv.fr/fr/datasets/impots-locaux/
+- BOFiP (Bulletin Officiel des Finances Publiques) — Évaluation des propriétés bâties : https://bofip.impots.gouv.fr/bofip/7273-PGP.html
+- Portail impots.gouv.fr — Réclamations contentieuses : https://www.impots.gouv.fr/

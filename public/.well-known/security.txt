@@ -1,0 +1,4 @@
+Contact: mailto:contact@ma-taxe-fonciere.fr
+Expires: 2027-07-10T00:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://www.ma-taxe-fonciere.fr/.well-known/security.txt
