@@ -27,6 +27,3 @@ jobs:
 
       - name: Tests unitaires (Vitest)
         run: node_modules/.bin/vitest run
-
-      # Les Edge Functions Deno sont testées manuellement contre le projet Supabase déployé
-      # (voir CLAUDE.md — pas de test local Deno dans ce pipeline)

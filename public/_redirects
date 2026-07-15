@@ -1,9 +1,0 @@
-# SPA deep-link fallback.
-#
-# Static files are matched first, so prerendered pages (e.g.
-# /guide/taxe-fonciere-2026/index.html, written by scripts/prerender.ts) are
-# served as-is. This rule only fires for paths with no matching file, letting
-# React Router handle client-side routes without a 404 on direct hits/refresh.
-#
-# 200 = rewrite (URL preserved), not a redirect.
-/*    /index.html    200

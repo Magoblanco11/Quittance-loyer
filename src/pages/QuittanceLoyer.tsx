@@ -1,7 +1,4 @@
 import React, { useState } from 'react';
-import { Header } from '@/components/Header';
-import { Footer } from '@/components/Footer';
-import { SEOHead } from '@/components/SEOHead';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -141,11 +138,12 @@ const QuittanceLoyer = () => {
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
-      <SEOHead
-        title="Quittance de loyer gratuite — Générateur PDF conforme | MaTaxeFoncière"
-        description="Générez gratuitement une quittance de loyer PDF conforme à l'article 21 de la loi du 6 juillet 1989 : loyer, charges, période, mentions légales obligatoires."
-      />
-      <Header />
+      <header className="border-b bg-card">
+        <div className="container mx-auto px-4 py-4 flex items-center gap-2">
+          <Receipt className="h-6 w-6 text-primary" />
+          <span className="text-lg font-semibold">Quittance de loyer</span>
+        </div>
+      </header>
       <main className="flex-1 container mx-auto px-4 py-10 max-w-3xl">
         <div className="text-center mb-8">
           <Receipt className="h-10 w-10 mx-auto text-primary mb-3" />
@@ -301,7 +299,12 @@ const QuittanceLoyer = () => {
           </AlertDescription>
         </Alert>
       </main>
-      <Footer />
+      <footer className="border-t bg-card mt-10">
+        <div className="container mx-auto px-4 py-6 text-center text-xs text-muted-foreground">
+          Générateur gratuit de quittances de loyer — conforme à l'art. 21 de la loi n° 89-462 du
+          6 juillet 1989. Le PDF est généré dans votre navigateur, aucune donnée n'est transmise.
+        </div>
+      </footer>
     </div>
   );
 };
